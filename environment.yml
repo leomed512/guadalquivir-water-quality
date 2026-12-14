@@ -1,0 +1,24 @@
+# Entorno local (Ubuntu) para análisis, QGIS-friendly y notebooks.
+# Crear:      conda env create -f environment.yml
+# Activar:    conda activate guadalquivir-wq
+# Actualizar: conda env update -f environment.yml --prune
+name: guadalquivir-wq
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - matplotlib
+  - geopandas
+  - rasterio
+  - xarray
+  - rioxarray
+  - shapely
+  - pyproj
+  - jupyterlab
+  - ipykernel
+  - pyyaml
+  - earthengine-api
+  # scipy / scikit-learn: solo cuando exista justificación metodológica.
+  # No se usan modelos de aprendizaje automático en la v1.

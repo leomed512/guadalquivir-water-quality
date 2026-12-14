@@ -1,0 +1,41 @@
+# Configuración compartida del proyecto.
+# NO poner aquí credenciales ni tokens (van fuera del repo).
+# Los valores marcados como "provisional" se revisan en la Fase 0.
+
+gee:
+  # ID del proyecto de Google Cloud registrado para Earth Engine.
+  # Cada usuaria/o lo define en su notebook o en config/project_local.yaml (ignorado por git).
+  project_id: "REEMPLAZAR_CON_TU_PROYECTO"
+
+crs:
+  analysis_epsg: 25830   # ETRS89 / UTM zona 30N (sistema oficial en España peninsular)
+  geographic_epsg: 4326
+
+time_series:
+  sentinel2:
+    collection: "COPERNICUS/S2_SR_HARMONIZED"   # Level-2A
+    start: "2017-03-28"   # provisional: inicio efectivo a confirmar en la auditoría (2017 vs 2019)
+    end: "2026-12-31"
+  landsat8:
+    collection: "LANDSAT/LC08/C02/T1_L2"
+    start: "2013-04-01"   # aprox.; confirmar primera fecha disponible en el catálogo GEE
+  landsat9:
+    collection: "LANDSAT/LC09/C02/T1_L2"
+    start: "2021-10-31"   # aprox.; confirmar primera fecha disponible en el catálogo GEE
+
+landsat_st:
+  # Factores para ST_B10 (Collection 2 Level-2). Verificar contra la documentación USGS.
+  scale: 0.00341802
+  offset: 149.0
+  thermal_native_resolution_m: 100   # TIRS; el producto se distribuye remuestreado a 30 m
+
+sectors:
+  # Preliminares, sin límites definitivos (ver docs/decisions_log.md)
+  - id: alto
+    name: "Curso alto (Jaén)"
+  - id: medio
+    name: "Curso medio (Córdoba)"
+  - id: bajo
+    name: "Curso bajo (Sevilla)"
+  - id: estuario
+    name: "Estuario y desembocadura (Sanlúcar / Doñana)"

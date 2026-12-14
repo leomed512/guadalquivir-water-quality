@@ -1,0 +1,82 @@
+# =========================================================
+# .gitignore — guadalquivir-water-quality
+# =========================================================
+
+# --- Datos crudos: nunca se versionan (se documenta su procedencia) ---
+data/raw/*
+!data/raw/.gitkeep
+
+# --- Rásters e imágenes satelitales pesadas ---
+*.tif
+*.tiff
+*.TIF
+*.TIFF
+*.jp2
+*.nc
+*.nc4
+*.h5
+*.hdf
+*.img
+*.vrt
+*.SAFE/
+*.zip
+*.tar
+*.tar.gz
+*.7z
+# Si alguna vez hace falta versionar un ráster pequeño de referencia,
+# añadir una excepción explícita, p. ej.: !data/reference/mini_ejemplo.tif
+
+# --- Auxiliares de QGIS / GDAL ---
+*.aux.xml
+*.ovr
+*.qgs~
+*.qgz~
+*.lock
+
+# --- Credenciales, tokens y secretos ---
+.env
+.env.*
+*.env
+credentials*.json
+*service_account*.json
+*-key.json
+*.pem
+*.key
+token*
+.config/earthengine/
+config/secrets.*
+config/*_local.*
+
+# --- Jupyter / Colab ---
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+
+# --- Quarto ---
+/.quarto/
+_site/
+_freeze/
+
+# --- Temporales y sistema ---
+tmp/
+temp/
+*.tmp
+*.bak
+*.swp
+*~
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# --- Instrucciones locales del asistente (no se versionan) ---
+CLAUDE.md
