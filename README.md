@@ -2,7 +2,7 @@
 
 **Multitemporal Monitoring of River Water Quality Using Sentinel-2 and Landsat 8/9: Turbidity and Surface Water Temperature along the Guadalquivir River and Estuary, Spain.**
 
-> 🚧 **Status: Phase 0 — design and feasibility.** No definitive satellite processing has been done yet. Nothing in this repository should be read as a validated result.
+> **Status: Phase 0 — design and feasibility.** No definitive satellite processing has been done yet. Nothing in this repository should be read as a validated result.
 
 ## Overview
 
